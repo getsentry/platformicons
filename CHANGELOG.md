@@ -1,5 +1,15 @@
 # Changelog
 
+## 9.11.0
+
+### New Features ✨
+
+- Map Laravel Go and Laravel Rust to the Laravel icon by @cleptric with @sentry-junior in [#252](https://github.com/getsentry/platformicons/pull/252)
+
+### Internal Changes 🔧
+
+- (release) Bump craft to 3.9.0 and update config by @sentry-junior in [#251](https://github.com/getsentry/platformicons/pull/251)
+
 ## 9.10.1
 
 ### New Features ✨
