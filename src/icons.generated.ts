@@ -156,6 +156,7 @@ import nvidia from '../svg/nvidia.svg';
 import openai from '../svg/openai.svg';
 import openfeature from '../svg/openfeature.svg';
 import opennext from '../svg/opennext.svg';
+import openrouter from '../svg/openrouter.svg';
 import opera from '../svg/opera.svg';
 import padrino from '../svg/padrino.svg';
 import perforce from '../svg/perforce.svg';
@@ -386,6 +387,7 @@ import nvidia_lg from '../svg_80x80/nvidia.svg';
 import openai_lg from '../svg_80x80/openai.svg';
 import openfeature_lg from '../svg_80x80/openfeature.svg';
 import opennext_lg from '../svg_80x80/opennext.svg';
+import openrouter_lg from '../svg_80x80/openrouter.svg';
 import opera_lg from '../svg_80x80/opera.svg';
 import padrino_lg from '../svg_80x80/padrino.svg';
 import perforce_lg from '../svg_80x80/perforce.svg';
@@ -617,6 +619,7 @@ export const icons: Record<string, string> = {
   "openai": openai,
   "openfeature": openfeature,
   "opennext": opennext,
+  "openrouter": openrouter,
   "opera": opera,
   "padrino": padrino,
   "perforce": perforce,
@@ -849,6 +852,7 @@ export const iconsLg: Record<string, string> = {
   "openai": openai_lg,
   "openfeature": openfeature_lg,
   "opennext": opennext_lg,
+  "openrouter": openrouter_lg,
   "opera": opera_lg,
   "padrino": padrino_lg,
   "perforce": perforce_lg,

@@ -169,6 +169,7 @@ export const PLATFORM_TO_ICON = {
   nvidia: "nvidia",
   openai: "openai",
   openfeature: "openfeature",
+  openrouter: "openrouter",
   opera: "opera",
   perforce: "perforce",
   perl: "perl",
