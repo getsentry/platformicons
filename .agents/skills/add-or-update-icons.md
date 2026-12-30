@@ -23,8 +23,6 @@ Add or update platform icons. Expects SVG art to be provided — as file content
 
 4. **Update `src/icons.generated.ts`.** Only for new icons. Add an import from `../svg/{name}.svg` and `../svg_80x80/{name}.svg` (with a `_lg` suffix), and add entries to both the `icons` and `iconsLg` objects — all alphabetically. Hyphens in filenames become underscores in the import identifier.
 
-5. **Pull request.** When creating a PR, request review from `design-engineering`.
-
 ## SVG Rules
 
 - The `<svg>` tag carries only `xmlns` and `viewBox`. No `width`, `height`, or `fill` on the root.
