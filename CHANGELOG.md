@@ -1,5 +1,17 @@
 # Changelog
 
+## 9.12.0
+
+### New Features ✨
+
+- Add Void icon by @andreiborza and @claude in [#258](https://github.com/getsentry/platformicons/pull/258)
+- Update TanStack icon to the new logo by @andreiborza and @claude in [#257](https://github.com/getsentry/platformicons/pull/257)
+- Add OpenRouter icon by @chargome and @claude in [#255](https://github.com/getsentry/platformicons/pull/255)
+
+### Other
+
+- Skill for adding Platform Icons by @Jesse-Box in [#256](https://github.com/getsentry/platformicons/pull/256)
+
 ## 9.11.0
 
 ### New Features ✨
