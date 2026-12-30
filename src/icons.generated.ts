@@ -224,6 +224,7 @@ import uno from '../svg/uno.svg';
 import unreal from '../svg/unreal.svg';
 import vercel from '../svg/vercel.svg';
 import visual_basic from '../svg/visual-basic.svg';
+import _void from '../svg/void.svg';
 import vscode from '../svg/vscode.svg';
 import vue from '../svg/vue.svg';
 import wasm from '../svg/wasm.svg';
@@ -455,6 +456,7 @@ import uno_lg from '../svg_80x80/uno.svg';
 import unreal_lg from '../svg_80x80/unreal.svg';
 import vercel_lg from '../svg_80x80/vercel.svg';
 import visual_basic_lg from '../svg_80x80/visual-basic.svg';
+import _void_lg from '../svg_80x80/void.svg';
 import vscode_lg from '../svg_80x80/vscode.svg';
 import vue_lg from '../svg_80x80/vue.svg';
 import wasm_lg from '../svg_80x80/wasm.svg';
@@ -687,6 +689,7 @@ export const icons: Record<string, string> = {
   "unreal": unreal,
   "vercel": vercel,
   "visual-basic": visual_basic,
+  "void": _void,
   "vscode": vscode,
   "vue": vue,
   "wasm": wasm,
@@ -920,6 +923,7 @@ export const iconsLg: Record<string, string> = {
   "unreal": unreal_lg,
   "vercel": vercel_lg,
   "visual-basic": visual_basic_lg,
+  "void": _void_lg,
   "vscode": vscode_lg,
   "vue": vue_lg,
   "wasm": wasm_lg,

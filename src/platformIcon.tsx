@@ -270,6 +270,7 @@ export const PLATFORM_TO_ICON = {
   uwp: "windows",
   vercel: "vercel",
   visualbasic: "visual-basic",
+  void: "void",
   vscode: "vscode",
   windows: "windows",
   xbox: "xbox",
