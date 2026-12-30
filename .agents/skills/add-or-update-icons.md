@@ -31,6 +31,7 @@ Add or update platform icons. Expects SVG art to be provided — as file content
 - First child is always `<rect width="100%" height="100%" fill="..."/>` — the background frame. Default fill is `"#fff"` or `"#000"` unless the brand dictates otherwise.
 - Whitespace between the `<rect>` and the art that follows. No elements jammed against the rect.
 - The art must be horizontally and vertically centered within the viewBox.
+- Retain the original aspect ratio of the art. Use uniform scaling — do not skew dimensions to fit a shape size.
 - Size the art to leave breathing room inside the viewBox:
   - Circle logos: ~64px content in 80px box (scale to ~16px in 20px box).
   - Square logos: ~56px content in 80px box (~14px in 20px).
